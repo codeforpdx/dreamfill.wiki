@@ -1,4 +1,4 @@
-###  The Project:
+##  The Project:
 
 The paperwork to apply for DACA renewal and other immigration proceedings is tedious. This is a web tool to make this process a little easier by doing the following:
 - A web interface for the user to provide all of the required information, which is then used to populate and download the filled-out PDF paperwork. 
