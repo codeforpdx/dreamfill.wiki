@@ -1,6 +1,8 @@
+A collaboration with [Portland Community College CLEAR Clinic](https://www.pcc.edu/clear-clinic/)
+
 ##  The Project:
 
-The paperwork to apply for DACA renewal and other immigration proceedings is tedious. This is a web tool to make this process a little easier by doing the following:
+The paperwork to apply for DACA renewal and other immigration proceedings is lengthy and tedious. This is a web tool to make this process a little easier with the following:
 - A web interface for the user to provide all of the required information, which is then used to populate and download the filled-out PDF paperwork. 
 - Input fields can have their own annotations, for example clarifying language for what is asked for or required in the field.
 - Immediate in-browser validation that the information in a field is correctly formatted.
